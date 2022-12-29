@@ -47,6 +47,11 @@ List here the full name, email, and student number for each member of the team:
 
 * Conor Rex Christensen - s3815282@student.rmit.edu.au - 3815282
 * Anson Guang Ping Go - s3767707@student.rmit.edu.au - 3767707
-* Jamal Ibaida - s3723430@student.rmit.edu.au - 3723430
+* Jamal Ibaida - s3723430@student.rmit.edu.au - 3723430  
+
+## Final Results  
+
+Our team was the first place in the contest out of 62 teams!
+
 
 

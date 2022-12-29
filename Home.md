@@ -41,7 +41,12 @@ Here include each student presentation:
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/3mftQOzlnZw/0.jpg)](https://youtu.be/3mftQOzlnZw)
 
 
-## Team Members
+## Team Name and Members
+
+Team name: Nasca_x2  
+
+Original repo: 
+![image](https://user-images.githubusercontent.com/50645262/209900771-127587f7-e6f0-40b9-bef5-eefe9e07da83.png)
 
 List here the full name, email, and student number for each member of the team:
 

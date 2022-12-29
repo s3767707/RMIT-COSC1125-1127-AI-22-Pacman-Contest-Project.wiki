@@ -51,7 +51,9 @@ List here the full name, email, and student number for each member of the team:
 
 ## Final Results  
 
-Our team was the first place in the contest out of 62 teams!
+Our team was the first place in the contest out of 62 teams!  
+
+![Screenshot 2022-12-29 143720](https://user-images.githubusercontent.com/50645262/209900338-71b0cbb0-3c8b-48fb-a453-a40527c0e1b4.png))
 
 
 
